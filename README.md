@@ -1,0 +1,1 @@
+This uses Manim to simulate a Playstation controller and can be adapted to make simple animations for math-based video game analysis!
